@@ -1,0 +1,1 @@
+streamlit==1.69.0\nultralytics==8.4.262\ntorch\ntorchvision\npillow\npandas\nopencv-python-headless\nstreamlit-webrtc\n
