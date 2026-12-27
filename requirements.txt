@@ -1,7 +1,0 @@
-streamlit==1.69.0
-ultralytics==8.4.262
-torch
-torchvision
-pillow
-pandas
-opencv-python-headless
